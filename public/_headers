@@ -1,0 +1,7 @@
+# Cloudflare Pages 응답 헤더 설정
+# 앱인토스 미니앱(yuchul-bosang-app)이 다른 주소에서 목록을 읽을 수 있게 허용해요.
+# 목록은 앱에서 누구나 보는 공개 기사 기반 데이터라 모든 주소(*)에 열어 둬요.
+/compensations.json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+  Cache-Control: public, max-age=300
