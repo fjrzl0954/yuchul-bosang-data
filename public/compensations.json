@@ -268,6 +268,141 @@
       "notes": "사용자가 준 내용은 고객 60명(12-01 발표). 12-04 비즈워치가 2,859명 추가(계좌번호 포함)로 2,919명이라 보도 → 최신 숫자로 씀. 보상안 미발표."
     },
     {
+      "howTo": "SSG닷컴이 보낸 개별 안내에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "ssg-2026",
+      "company": "SSG닷컴",
+      "title": "SSG닷컴 개인정보 유출",
+      "incident": "2026년 11월 4일 외부에 공개된 API의 취약점으로 고객 정보에 무단 접근한 사실 확인. 고객 이름과 내부 고객번호가 주로 유출됐고, 일부 고객은 연락처와 주소도 포함. 몇 명이 유출됐는지는 공개하지 않았어요.",
+      "target": "SSG닷컴 고객 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 출처를 모르는 문자나 링크는 누르지 마세요.",
+      "officialUrl": "https://www.ssg.com",
+      "sources": [
+        {
+          "url": "https://biz.sbs.co.kr/article/20000344770",
+          "outlet": "SBS Biz",
+          "title": "[단독] SSG닷컴도 개인정보 유출…\"개보위에 신고 완료\""
+        },
+        {
+          "url": "https://supple.kr/news/cmw4m7k32ibokal9p0qdn7ry3",
+          "outlet": "서플(SBS Biz)",
+          "title": "SSG닷컴도 뚫렸다…유통업계 개인정보 유출 '도미노'"
+        }
+      ],
+      "services": [
+        "SSG닷컴",
+        "쇼핑"
+      ],
+      "notes": "2026-11-06 보도. KISA(5일)·개인정보위(6일) 신고, 개별 통지. 유출 인원 비공개. 보상안 미발표."
+    },
+    {
+      "howTo": "다나와 홈페이지 사과문과 개별 안내문에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "danawa-2026",
+      "company": "다나와",
+      "title": "다나와 개인정보 유출",
+      "incident": "2026년 11월 25일 외부의 불법 접근으로 침해사고 발생(사흘간 서비스 중단). 일부 회원의 이름, 아이디, 휴대전화번호, 전화번호 유출 확인. 상품 주문 내역, 결제 금액, 설치 대행·이사 서비스 이용 고객의 주소와 상담 내용도 유출됐을 수 있다고 안내했어요. 비밀번호와 결제정보는 유출되지 않았다고 해요.",
+      "target": "다나와 회원 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 다나와가 보낸 안내문에서 내 정보 중 무엇이 유출됐을 수 있는지 확인하세요.",
+      "officialUrl": "https://www.danawa.com",
+      "sources": [
+        {
+          "url": "https://www.mt.co.kr/tech/2026/11/29/2026112915294370210",
+          "outlet": "머니투데이",
+          "title": "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\""
+        },
+        {
+          "url": "https://zdnet.co.kr/view?no=20261127184035",
+          "outlet": "지디넷코리아",
+          "title": "다나와 장애 장기화 조짐…'사이버 복원력' 주목"
+        }
+      ],
+      "services": [
+        "다나와",
+        "쇼핑"
+      ],
+      "notes": "2026-11-29 홈페이지 사과문(머니투데이). 유출 인원 미공개. 보상안 미발표."
+    },
+    {
+      "howTo": "CJ올리브영 홈페이지 공지에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "oliveyoung-2026",
+      "company": "CJ올리브영",
+      "title": "CJ올리브영 개인정보 유출",
+      "incident": "2026년 11월 23일 회사 업무시스템에 외부 비인가 접근. 총 790명 유출(임직원 639명, 협력사 관계자 106명, 일반 고객 45명). 이름, 회원 ID, 이메일, 전화번호, 생년월일 등. 결제 정보와 비밀번호는 유출되지 않았다고 해요.",
+      "target": "CJ올리브영 고객 중 유출 안내를 받은 분(일반 고객은 45명)",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요.",
+      "officialUrl": "https://www.oliveyoung.co.kr",
+      "sources": [
+        {
+          "url": "https://news.mtn.co.kr/article/2026112622451459286",
+          "outlet": "머니투데이방송",
+          "title": "CJ올리브영, 외부 비인가 접근으로 790명 개인정보 유출"
+        },
+        {
+          "url": "https://www.wikitree.co.kr/articles/1178165",
+          "outlet": "위키트리",
+          "title": "CJ올리브영 업무시스템 뚫려 790명 개인정보 유출…피해자 80% 이상이 임직원"
+        }
+      ],
+      "services": [
+        "올리브영",
+        "쇼핑"
+      ],
+      "notes": "2026-11-26 홈페이지 공지. 서울경제가 회원번호만 담긴 정보 234만여 건 유출을 따로 보도했지만 다른 곳에서 확인 안 돼 넣지 않음. 보상안 미발표."
+    },
+    {
+      "howTo": "과학기술인공제회 홈페이지 공지와 안내 문자에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "sema-2026",
+      "company": "과학기술인공제회",
+      "title": "과학기술인공제회 개인정보 유출",
+      "incident": "2026년 11월 8일 서버 보안 취약점을 악용한 침해사고. 회원정보 약 21만 건 유출(탈퇴 회원 포함). 회원번호, 이름, 생년월일, 아이디, 휴대전화번호, 이메일, 자택 주소, 직장명, 부서, 직급 등 16종. 주민등록번호와 비밀번호도 유출됐지만 암호화된 상태라고 해요.",
+      "target": "과학기술인공제회 회원·탈퇴 회원 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 공제회 홈페이지 비밀번호를 바꾸고, 같은 비밀번호를 쓰는 다른 곳도 바꾸세요. 공제회를 사칭한 전화·문자·이메일을 조심하세요.",
+      "officialUrl": "https://www.sema.or.kr",
+      "sources": [
+        {
+          "url": "https://news.mtn.co.kr/article/2026112714154880272",
+          "outlet": "머니투데이방송",
+          "title": "과학기술인공제회도 해킹 피해…회원정보 21만건 유출"
+        }
+      ],
+      "services": [
+        "과학기술인공제회",
+        "공제회"
+      ],
+      "notes": "11-25 최종 확인, 11-26 홈페이지 공지, 11-27 문자. 21만은 건수(중복 제외 인원 미공개). 보상안 미발표."
+    },
+    {
       "id": "payco-2026",
       "company": "페이코",
       "title": "페이코 개인정보 유출 보상",
@@ -607,6 +742,41 @@
         "교통"
       ],
       "notes": "운영: 서울시설공단. 공단 공지(2026-08-14, 2026-10-27): 선택 기간 2026-08-26~11-27 23:59, 지나면 선택·사용 불가. 이미 선택한 일부 회원은 정기권 종료 다음 날 또는 보유 이용권 기간 뒤 92일까지 사용 가능해 아직 기한이 남았을 수 있다. 문의 1599-0120. 유출 항목: 아이디, 전화번호, 이메일, 주소, 생년월일, 성별, 체중(이름·주민번호 없음)."
+    },
+    {
+      "howTo": "G마켓 사이트 사과문과 개별 안내문에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": "2026-11-01",
+      "status": "closed",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "gmarket-2026",
+      "company": "G마켓",
+      "title": "G마켓 개인정보 유출 보상",
+      "incident": "2026년 10월 28~29일 무단 접근으로 개인정보 유출(10월 30일 확인). 이름, 아이디, e쿠폰 핀번호, 전화번호, 이메일, 주소 등. 로그인 비밀번호는 유출되지 않았다고 해요. 유출 인원은 공개하지 않았어요.",
+      "target": "G마켓 고객 중 유출이 확인된 분",
+      "reward": "스마일캐시 1만 원. e쿠폰이 무단으로 쓰인 분은 피해 금액 전액(액면가 기준)",
+      "action": "따로 신청하지 않아도 돼요. G마켓이 11월 1일 피해 고객 전원에게 지급을 마쳤다고 해요.",
+      "officialUrl": "https://www.gmarket.co.kr",
+      "sources": [
+        {
+          "url": "https://biz.sbs.co.kr/article/20000343532",
+          "outlet": "SBS Biz",
+          "title": "G마켓, 개인정보 유출 고객에 1만원…e쿠폰 피해는 전액 배상"
+        },
+        {
+          "url": "https://newstomato.com/ReadNews.aspx?no=1318867",
+          "outlet": "뉴스토마토",
+          "title": "G마켓, 개인정보 유출 고객에 1만원 보상…e쿠폰 피해 전액 배상"
+        }
+      ],
+      "services": [
+        "G마켓",
+        "쇼핑"
+      ],
+      "notes": "2026-11-02 보도. 지급 완료(11-01) → closed(지난 보상)."
     }
   ]
 }
