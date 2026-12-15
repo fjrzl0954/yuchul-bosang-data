@@ -1,7 +1,7 @@
 {
   "_meta": {
     "app": "유출 보상 모아보기",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-15",
     "statusValues": {
       "open": "지금 신청하거나 받을 수 있음",
       "use_by": "신청은 끝났고, 받은 보상의 사용기한이 남음",
@@ -17,6 +17,256 @@
     ]
   },
   "items": [
+    {
+      "howTo": "롯데온 홈페이지 공지사항(사과문)에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "lotteon-2026",
+      "company": "롯데온",
+      "title": "롯데온 개인정보 유출",
+      "incident": "2026년 12월 5일 외부 불법 로그인으로 개인회원 약 714만 명 정보 유출(12월 10일 발표). 약 336만 명은 연계정보(CI)만, 약 378만 명은 다른 회원정보도 함께 유출. 이름, 휴대전화번호, 아이디, 생년월일, 배송지 주소, 공동현관 비밀번호, 환불계좌, 개인통관고유부호, 주문상품 내역 등이 유출됐을 수 있어요.",
+      "target": "롯데온 개인회원 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 롯데온 비밀번호를 바꾸고, 출처를 모르는 링크는 누르지 마세요. 공동현관 비밀번호가 유출됐을 수 있으니 바꿔 두면 좋아요.",
+      "officialUrl": "https://www.lotteon.com",
+      "sources": [
+        {
+          "url": "https://biz.sbs.co.kr/article/20000352038",
+          "outlet": "SBS Biz",
+          "title": "롯데온, 714만명 개인정보 유출…홈페이지·문자 공지"
+        },
+        {
+          "url": "https://ajunews.com/view/20261210175002155",
+          "outlet": "아주경제",
+          "title": "롯데온도 뚫렸다…고객 714만명 개인정보 유출"
+        },
+        {
+          "url": "https://weekly.khan.co.kr/article/202612132228001",
+          "outlet": "주간경향",
+          "title": "롯데온 336만명 ‘CI 유출’…정작 CI가 뭔지 설명도 없었다"
+        }
+      ],
+      "services": [
+        "롯데온",
+        "쇼핑"
+      ],
+      "notes": "2026-12-10 발표. 롯데온은 기술적 한계로 고객별 실제 유출 항목을 특정하기 어려워 가능성 있는 항목을 모두 안내했다고 함(아주경제). 보상안 미발표 → pending."
+    },
+    {
+      "howTo": "LF몰 홈페이지 공지사항에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "lfmall-2026",
+      "company": "LF몰",
+      "title": "LF몰 개인정보 유출",
+      "incident": "2026년 12월 4일 외부인이 개인정보처리시스템에 허가 없이 접근해 고객 15만 3,376명 정보 유출. 아이디, 암호화된 비밀번호, 이름, 생년월일, 휴대전화번호, 성별, 이메일(사람마다 다름).",
+      "target": "LF몰 고객 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 다음에 로그인할 때 비밀번호를 새로 정하고, 다른 곳에서도 같은 비밀번호를 쓰면 함께 바꾸세요.",
+      "officialUrl": "https://www.lfmall.co.kr",
+      "sources": [
+        {
+          "url": "https://news.mtn.co.kr/article/2026120715275774031",
+          "outlet": "머니투데이방송",
+          "title": "LF몰, 고객 15만여명 개인정보 유출…아이디·연락처 등 포함"
+        },
+        {
+          "url": "https://sateconomy.co.kr/news/view/1065574387810762",
+          "outlet": "토요경제",
+          "title": "LF몰, 연말 쇼핑성수기 앞두고 고객 15만여명 개인정보 유출 비상"
+        }
+      ],
+      "services": [
+        "LF몰",
+        "쇼핑"
+      ],
+      "notes": "2026-12-07 발표. 유출 대상 고객에게 개별 통지, 홈페이지에 공지(머니투데이방송). 보상안 미발표."
+    },
+    {
+      "howTo": "유출 안내 문자 또는 코웨이 홈페이지 공지에서 확인. 전담 상담센터 1588-5200",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "coway-2026",
+      "company": "코웨이",
+      "title": "코웨이 개인정보 유출",
+      "incident": "2026년 12월 8~9일 판매인용 모바일 주문 시스템이 공격받아 고객 약 7만 8천 명 정보 유출. 이름, 휴대전화번호, 주소 일부, 주문정보, 담당 판매인 이름. 약 900명은 생년월일, 성별, 전체 주소, 카드사·은행 이름, 카드 유효기간도 유출. 주민등록번호는 유출되지 않았다고 해요.",
+      "target": "코웨이 고객 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 코웨이나 판매인이라며 렌탈료 납부 계좌를 바꾸라는 연락이 오면 따르지 말고 코웨이에 직접 확인하세요.",
+      "officialUrl": "https://www.coway.com",
+      "sources": [
+        {
+          "url": "https://www.smarttoday.co.kr/ko-kr/articles/114508",
+          "outlet": "스마트투데이",
+          "title": "코웨이, 고객 7만8000명 개인정보 유출…900명은 카드 유효기간도"
+        },
+        {
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496753",
+          "outlet": "스페셜타임스",
+          "title": "코웨이, 모바일 주문서비스 개인정보 유출 확인…약 7만8천 명 대상"
+        }
+      ],
+      "services": [
+        "코웨이",
+        "렌탈"
+      ],
+      "notes": "2026-12-10 보도. 카드번호·계좌번호는 암호화된 값과 앞자리 일부 형태로 포함(스마트투데이). 연락처 없는 고객은 홈페이지 공지로 안내. 보상안 미발표."
+    },
+    {
+      "howTo": "CU 홈페이지 공지에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "cu-2026",
+      "company": "CU",
+      "title": "CU 고객센터 개인정보 유출",
+      "incident": "2026년 12월 2일쯤 BGF리테일 고객상담 시스템(CU 고객센터 서버)에 외부 침입. 고객센터에 문의한 고객 일부의 이름, 휴대전화번호, 이메일 497건 유출(12월 11일 발표). CU 멤버십 회원 정보는 별도 시스템이라 안전하다고 해요.",
+      "target": "CU 고객센터에 문의한 적이 있고 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. CU를 사칭한 문자나 전화, 출처를 모르는 링크를 조심하세요.",
+      "officialUrl": "https://cu.bgfretail.com",
+      "sources": [
+        {
+          "url": "https://news.mtn.co.kr/article/2026121116534328777",
+          "outlet": "머니투데이방송",
+          "title": "CU 고객센터 해킹 피해…이름·전화번호 등 497건 유출"
+        },
+        {
+          "url": "https://supple.kr/news/cmxiptujd7go2vrxhvh0o9coe",
+          "outlet": "서플",
+          "title": "CU 고객센터 개인정보 497건 유출…BGF리테일 “멤버십 정보는 안전”"
+        }
+      ],
+      "services": [
+        "CU",
+        "편의점"
+      ],
+      "notes": "2026-12-11 발표. 12-04 외부 IP 침입 인지, 12-10 유출 정황 확인, 실제 유출은 12-02께로 추정. 성명 330·휴대전화 44·이메일 156건(중복 있음). 보상안 미발표."
+    },
+    {
+      "howTo": "11번가가 보낸 유출 안내 문자·이메일에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "11st-2026",
+      "company": "11번가",
+      "title": "11번가 개인정보 유출",
+      "incident": "2026년 12월 3일 비정상적인 외부 접근 확인. 판매자와 고객 7,485명 정보 유출(대부분 판매자). 이름, 휴대전화번호, 이메일 등. 구매 내역과 카드 결제 정보는 유출되지 않았다고 해요.",
+      "target": "11번가 판매자·고객 중 유출 안내(문자·이메일)를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 11번가가 보낸 문자·이메일에 피해 예방 방법과 손해가 생겼을 때 보상받는 방법이 안내돼 있어요.",
+      "officialUrl": "https://www.11st.co.kr",
+      "sources": [
+        {
+          "url": "https://news.mtn.co.kr/article/2026120709203581540",
+          "outlet": "머니투데이방송",
+          "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등"
+        },
+        {
+          "url": "https://fnnews.com/news/202612061341132016",
+          "outlet": "파이낸셜뉴스",
+          "title": "11번가, 비정상 외부 접근에 7485명 개인정보 유출...대부분 판매자"
+        }
+      ],
+      "services": [
+        "11번가",
+        "쇼핑"
+      ],
+      "notes": "2026-12-05 통지. 일반 고객은 주로 휴대전화번호, 이름+휴대전화번호 함께 유출 61건. 보상안 미발표."
+    },
+    {
+      "howTo": "KDB산업은행 홈페이지 공지 또는 개별 안내에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "kdb-2026",
+      "company": "KDB산업은행",
+      "title": "KDB산업은행 개인정보 유출",
+      "incident": "2026년 12월 3일 퇴직연금·뱅킹 사이트 해킹으로 고객 216명 정보 유출(잠정). 이름, 나이, 주민등록번호, 고객번호, 휴대전화번호, 주소, 이메일, 계좌번호, 퇴직연금 계약번호, 직장 주소·연락처 등. 지금까지 금전 피해는 없다고 해요.",
+      "target": "KDB산업은행 고객 중 개별 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 주민등록번호와 계좌번호가 유출됐을 수 있으니 은행·검찰·금융감독원을 사칭하는 전화를 특히 조심하세요.",
+      "officialUrl": "https://www.kdb.co.kr",
+      "sources": [
+        {
+          "url": "https://biz.sbs.co.kr/article/20000351266",
+          "outlet": "SBS Biz",
+          "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함"
+        },
+        {
+          "url": "https://news.mtn.co.kr/article/2026120418475174760",
+          "outlet": "머니투데이방송",
+          "title": "산업은행도 해킹 피해...금융당국, 5일 현장점검 착수"
+        }
+      ],
+      "services": [
+        "KDB산업은행",
+        "은행"
+      ],
+      "notes": "216명은 잠정 집계. 피해 고객 개별 통지 완료 보도. 보상안 미발표."
+    },
+    {
+      "howTo": "NH투자증권 개별 안내 또는 정보 유출 전담 상담 창구에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-15",
+      "addedAt": "2026-12-15",
+      "id": "nh-securities-2026",
+      "company": "NH투자증권",
+      "title": "NH투자증권 개인정보 유출",
+      "incident": "2026년 11월 28~30일 외부 해킹 공격. 처음엔 고객 60명(이름, 내부 고객관리번호)으로 발표했지만, 12월 4일 계좌번호가 포함된 2,859명이 더 확인돼 고객 2,919명으로 늘었어요. 임직원·협력사 5,042명 정보는 따로 유출. 유출된 정보만으로는 출금이나 거래가 안 된다고 해요.",
+      "target": "NH투자증권 고객 중 개별 안내를 받은 분(안내를 받지 않았으면 대상이 아니라고 해요)",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. NH투자증권을 사칭한 연락이 오면 전담 상담 창구에 신고하세요.",
+      "officialUrl": "https://www.nhsec.com",
+      "sources": [
+        {
+          "url": "https://news.bizwatch.co.kr/article/market/2026/12/01/0015",
+          "outlet": "비즈워치",
+          "title": "NH증권, 해킹 공격에 고객 60명 정보 유출…주요 개인정보는 포함 안 돼"
+        },
+        {
+          "url": "https://news.bizwatch.co.kr/article/market/2026/12/04/0038",
+          "outlet": "비즈워치",
+          "title": "NH투자증권, 해킹 정보유출 추가 확인...피해 고객 2919명"
+        }
+      ],
+      "services": [
+        "NH투자증권",
+        "증권"
+      ],
+      "notes": "사용자가 준 내용은 고객 60명(12-01 발표). 12-04 비즈워치가 2,859명 추가(계좌번호 포함)로 2,919명이라 보도 → 최신 숫자로 씀. 보상안 미발표."
+    },
     {
       "id": "payco-2026",
       "company": "페이코",
@@ -147,7 +397,7 @@
       "id": "samsung-securities-2026",
       "company": "삼성증권",
       "title": "삼성증권 개인정보 유출 지원",
-      "incident": "홈페이지 고객의 소리(VOC) 시스템 등 외부 침입. 임직원 포함 1만 3,895명 유출 확인.",
+      "incident": "홈페이지 고객의 소리(VOC) 시스템 등 외부 침입(2026년 11월 21일 확인). 임직원 포함 1만 3,895명 유출 확인. 이름, 계좌번호, 주소, 연락처, 운전면허번호 등(사람마다 다름).",
       "target": "개인정보 유출이 확인된 삼성증권 고객",
       "reward": "지원금 3만 원, 보이스피싱 보상보험 1년(최대 1,000만 원 보장), 2027년 1월 국내주식 온라인 거래수수료 면제(유관기관 제비용 제외), 2차 금융피해가 확인되면 실제 피해액 보상",
       "action": "따로 신청하지 않아도 돼요. 지원금 3만 원은 12월 말까지 지급될 예정이에요. 보험도 회사가 한꺼번에 가입해요.",
@@ -168,9 +418,19 @@
           "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169585",
           "outlet": "티티엘뉴스",
           "title": "삼성증권, 개인정보 유출 고객 1만3895명 전원에게 지원금 3만원 지급"
+        },
+        {
+          "url": "https://www.metroseoul.co.kr/article/20261204500088",
+          "outlet": "메트로신문",
+          "title": "삼성증권, 개인정보 유출 1만3895명으로 확대…1인당 3만원 지원"
+        },
+        {
+          "url": "https://kukinews.com/article/view/kuk202612040157",
+          "outlet": "쿠키뉴스",
+          "title": "삼성증권, 해킹 피해 고객당 3만원 보상…보이스피싱 보험도 지원"
         }
       ],
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-15",
       "addedAt": "2026-12-05",
       "services": [
         "삼성증권",
