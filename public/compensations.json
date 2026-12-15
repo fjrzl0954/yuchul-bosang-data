@@ -1,0 +1,352 @@
+{
+  "_meta": {
+    "app": "유출 보상 모아보기",
+    "lastUpdated": "2026-12-08",
+    "statusValues": {
+      "open": "지금 신청하거나 받을 수 있음",
+      "use_by": "신청은 끝났고, 받은 보상의 사용기한이 남음",
+      "pending": "보상 예정이지만 세부 내용 미확정",
+      "closed": "끝났거나 받을 것이 없음"
+    },
+    "rules": [
+      "officialUrl은 회사나 정부의 공식 도메인만 넣는다.",
+      "officialUrlVerified가 false이면 출시 전에 직접 열어서 확인한다.",
+      "officialUrl이 비어 있으면 앱에서 버튼을 숨기고 '공식 신청 경로 미공개'로 표시한다.",
+      "모든 항목은 언론 보도를 근거로 작성했다. 출시 전에 각 회사 공지 원문과 대조한다.",
+      "sources의 title은 기사·공지 페이지의 실제 제목(og:title 또는 title)을 그대로 옮긴다. 사이트 이름 꼬리만 뗀다(2026-12-02 수집)."
+    ]
+  },
+  "items": [
+    {
+      "id": "payco-2026",
+      "company": "페이코",
+      "title": "페이코 개인정보 유출 보상",
+      "incident": "2026년 12월 5일 해킹. 개인회원 약 570만 명, 가맹점회원 약 36만 명 유출. 일부는 주민등록번호·신분증 사본도 포함. 아이디·비밀번호, 결제 비밀번호, 카드 정보는 유출되지 않았다고 해요.",
+      "target": "페이코 개인회원·가맹점회원 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요(회사가 지원·보상 방안을 나중에 공개할 예정)",
+      "action": "페이코에 로그인해 '개인정보 유출 조회'에서 대상인지 확인하세요. 보상 내용은 아직 나오지 않았어요. 페이코 안내 문자에는 링크가 없으니, 링크가 있는 문자는 누르지 마세요.",
+      "howTo": "페이코 홈페이지나 앱에 로그인 > 개인정보 유출 조회. 전담 상담센터 전화 1599-6361",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrl": "https://www.payco.com",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://www.fnnews.com/news/202612081432024755",
+          "outlet": "파이낸셜뉴스",
+          "title": "페이코 개인정보 606만명 유출…일부 주민등록번호·신분증도 포함"
+        },
+        {
+          "url": "https://www.mt.co.kr/tech/2026/12/08/2026120814171931611",
+          "outlet": "머니투데이",
+          "title": "NHN페이코 개인·가맹점 606만명 개인정보 유출…계좌·주민번호 포함"
+        },
+        {
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296471",
+          "outlet": "톱스타뉴스",
+          "title": "NHN페이코, 606만 명 개인정보 유출…보상은?"
+        },
+        {
+          "url": "https://www.wikitree.co.kr/articles/1181385",
+          "outlet": "위키트리",
+          "title": "NHN페이코, 개인회원 570만·가맹점회원 36만 개인정보 유출 확인"
+        }
+      ],
+      "lastChecked": "2026-12-08",
+      "addedAt": "2026-12-08",
+      "services": [
+        "페이코",
+        "간편결제"
+      ],
+      "notes": "2026-12-08 발표. payco.com 첫 화면에 유출 공지 팝업(/noti/personal-info-leakage.nhn: 12월 6일 확인, 전담 상담센터 1599-6361, privacy@payco.com)과 공지 '개인정보 유출 안내 및 사과 말씀드립니다.'(/cs/notice.nhn?opnLnk=5631, 본문은 JS라 못 읽음)를 직접 확인. 보상 기준·범위·일정은 미공개('추후 공개') → pending. 보상안이 나오면 reward·action·status 갱신할 것. 유출 12/5 14~18시, 인지 12/6 16시(재경일보 등)."
+    },
+    {
+      "id": "tving-2026",
+      "company": "티빙",
+      "title": "티빙 개인정보 유출 보상",
+      "incident": "2026년 5월 사이버 침해 사고. 3,954만 개 계정 유출.",
+      "target": "유출 대상자로 안내받고 기간 안에 보상을 신청한 회원",
+      "reward": "티빙 포인트 50P(5,000원 상당), 웨이브 1개월 이용권 또는 CGV 콤보 5,000원 할인 쿠폰, 프리미엄 시청 기능, 해킹·피싱 안심보험 1년(최대 300만 원 보장)",
+      "action": "신청은 10월 30일에 끝났어요. 받은 포인트와 쿠폰을 기한 안에 쓰세요. 웨이브 이용권은 기한 안에 등록해야 해요.",
+      "howTo": "티빙 앱 또는 홈페이지 로그인 > MY 메뉴에서 지급된 보상 확인",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "포인트·쿠폰 사용, 웨이브 이용권 등록 마감",
+      "status": "use_by",
+      "officialUrl": "https://www.tving.com",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://www.insight.co.kr/news/572151",
+          "outlet": "인사이트",
+          "title": "“직접 신청 안 하면 못 받는다”... 티빙, 개인정보 유출 사고 보상안 공개"
+        },
+        {
+          "url": "https://biz.sbs.co.kr/amp/article/20000337324",
+          "outlet": "SBS Biz",
+          "title": "'개인정보 유출' 티빙, 보상 신청 기간 연장"
+        },
+        {
+          "url": "https://www.ytn.co.kr/_ln/0103_202609071052485088",
+          "outlet": "YTN",
+          "title": "티빙, 오늘부터 개인정보 유출 피해보상 접수...30일 마감"
+        }
+      ],
+      "lastChecked": "2026-11-30",
+      "services": [
+        "티빙",
+        "OTT"
+      ],
+      "notes": "프리미엄 시청 기능의 종료일은 보도마다 다르다(12월 31일 또는 2027년 1월 31일). 추가 접수자는 기간이 다를 수 있으니 티빙 공지로 확인할 것. 안심보험은 현금 보상이 아니라 피해 발생 시 보장 한도다."
+    },
+    {
+      "id": "kepco-2026",
+      "company": "한국전력",
+      "title": "한국전력 개인정보 유출 피해 예방 지원",
+      "incident": "2026년 11월 사이버 공격. 한전ON과 전자조달시스템(SRM) 이용자 약 152만 명 유출.",
+      "target": "한전ON이나 한전 전자조달시스템을 쓰는 분 중 유출 통지를 받은 분",
+      "reward": "명의도용 방지·피해 보상 서비스 1년 이용권(NICE평가정보 '지키미케어십'. 피싱·해킹 피해 최대 1,000만 원 보장)",
+      "action": "한전ON에서 유출 대상인지 확인하세요. 대상이면 이용권 번호가 문자·알림톡·이메일로 왔을 수 있어요. 나이스지키미에 가입하고 번호를 등록해야 쓸 수 있어요.",
+      "howTo": "한전ON 홈페이지 '유출대상 여부 및 유출항목 조회'에서 본인 확인. 이용권은 나이스지키미(credit.co.kr)에 가입한 뒤 번호 등록",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "이용권 등록 마감. 등록한 날부터 1년 동안 사용",
+      "status": "open",
+      "officialUrl": "https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&boardNo=2822",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261125_0003882264",
+          "outlet": "뉴시스",
+          "title": "한전, 개인정보 유출 고객에 보안서비스 무상 제공…금융사기땐 최대 1천만원 보상"
+        },
+        {
+          "url": "https://www.sedaily.com/article/20119082",
+          "outlet": "서울경제",
+          "title": "정보유출에 ‘보상보험’ 꺼낸 한전…명의도용 차단 1년 무료"
+        },
+        {
+          "url": "https://www.asiatoday.co.kr/view.php?key=20261125010009839",
+          "outlet": "아시아투데이",
+          "title": "한전, 정보유출 보호 대책 추진…NICE 이용권 150만명분 배부"
+        },
+        {
+          "url": "https://www.fnnews.com/news/202611221923247138",
+          "outlet": "파이낸셜뉴스",
+          "title": "한전 해킹… 주민번호·계좌·카드번호 등 152만명 정보 유출"
+        }
+      ],
+      "lastChecked": "2026-12-02",
+      "services": [
+        "한국전력",
+        "전기요금"
+      ],
+      "notes": "한전 공지(2026-11-22, kepco.co.kr에서 직접 확인)는 '명의도용 방지 및 피해보상 서비스 이용권'이라고 부른다. '지키미케어십' 이름, 등록 마감 2027-12-31, 발송일 11/25~26, 최대 1,000만 원 보장은 언론 보도로만 확인했다. 등록하지 않으면 활성화되지 않는다. 한전ON 조회 페이지(online.kepco.co.kr/MLK001D01)는 JS 페이지라 내용을 읽지 못했다. 123이 유출 문의도 받는지, SRM 이용자도 이용권 대상인지는 확인하지 못했다. 유출 규모: 한전ON 650,487명, SRM 869,761명(fnnews)."
+    },
+    {
+      "id": "samsung-securities-2026",
+      "company": "삼성증권",
+      "title": "삼성증권 개인정보 유출 지원",
+      "incident": "홈페이지 고객의 소리(VOC) 시스템 등 외부 침입. 임직원 포함 1만 3,895명 유출 확인.",
+      "target": "개인정보 유출이 확인된 삼성증권 고객",
+      "reward": "지원금 3만 원, 보이스피싱 보상보험 1년(최대 1,000만 원 보장), 2027년 1월 국내주식 온라인 거래수수료 면제(유관기관 제비용 제외), 2차 금융피해가 확인되면 실제 피해액 보상",
+      "action": "따로 신청하지 않아도 돼요. 지원금 3만 원은 12월 말까지 지급될 예정이에요. 보험도 회사가 한꺼번에 가입해요.",
+      "howTo": "삼성증권 홈페이지 공지사항 또는 정보 유출 고객 전담 상담창구에서 확인. 홈페이지는 밤 8시~오전 7시 30분과 휴일에 쉬니 그때는 mPOP 앱을 이용",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": "2026-12-31",
+      "status": "open",
+      "officialUrl": "https://www.samsungpop.com",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://www.newspim.com/news/view/20261204001090",
+          "outlet": "뉴스핌",
+          "title": "삼성증권, 개인정보 유출 고객에 3만원 지원"
+        },
+        {
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169585",
+          "outlet": "티티엘뉴스",
+          "title": "삼성증권, 개인정보 유출 고객 1만3895명 전원에게 지원금 3만원 지급"
+        }
+      ],
+      "lastChecked": "2026-12-05",
+      "addedAt": "2026-12-05",
+      "services": [
+        "삼성증권",
+        "증권"
+      ],
+      "notes": "2026-12-04 홈페이지 공지로 발표(뉴스핌). 처음 알려진 유출 인원 8,241명에서 재점검 후 1만3,895명으로 늘었다. 지급일은 \"이달 말까지 완료 예정\"이라 paymentDate를 12-31로 둠. 대상 조회 메뉴가 있는지는 확인 못함."
+    },
+    {
+      "id": "daishin-2026",
+      "company": "대신증권",
+      "title": "대신증권 개인신용정보 유출 지원",
+      "incident": "2026년 10월 해킹. 고객 38,490명 유출.",
+      "target": "유출 통지를 받은 대신증권 고객",
+      "reward": "현금 1만 원, 보이스피싱·스미싱 피해보상보험 1년(최대 1,000만 원 보장), 12월 국내 주식 거래수수료와 업무 수수료 면제",
+      "action": "따로 신청하지 않아도 돼요. 현금 1만 원은 12월 1일에 지급될 예정이었어요. 받았는지와 유출 대상인지는 대신증권 홈페이지에서 확인하세요.",
+      "howTo": "대신증권 홈페이지의 유출 여부 조회 메뉴에서 본인 인증 후 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": "2026-12-01",
+      "status": "open",
+      "officialUrl": "https://www.daishin.com",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://www.smarttoday.co.kr/ko-kr/articles/113569",
+          "outlet": "스마트투데이",
+          "title": "대신증권, '해킹 정보유출' 고객 보상책 마련..피해보상보험 가입 등"
+        },
+        {
+          "url": "https://sateconomy.co.kr/news/view/1065592978333991",
+          "outlet": "토요경제",
+          "title": "대신증권, 정보유출 고객에 현금 1만원·수수료 면제"
+        }
+      ],
+      "lastChecked": "2026-11-30",
+      "services": [
+        "대신증권",
+        "증권"
+      ],
+      "notes": "이 지원과 별개로 손해배상 청구나 개인정보 분쟁조정 신청을 할 수 있고, 지원 혜택이 그 권리에 영향을 주지 않는다고 회사가 밝혔다. 계좌를 폐쇄한 고객의 신청 방법은 보도 한 곳에서만 확인됐으니 공지로 재확인할 것."
+    },
+    {
+      "id": "kurly-2026",
+      "company": "컬리",
+      "title": "컬리 큐레이터 개인정보 유출 보상",
+      "incident": "2026년 11월 17일 외부 공격. 큐레이터 10,699명과 임직원 199명, 일반 회원 일부 유출.",
+      "target": "컬리 큐레이터 프로그램에 참여했고 유출 안내를 받은 분. 일반 컬리 회원은 대부분 대상이 아니에요.",
+      "reward": "유출 범위에 따라 5만~15만 원 상당 적립금(지급일부터 1년 동안 컬리 앱에서 사용)",
+      "action": "적립금은 이미 지급됐다고 회사가 밝혔어요. 컬리 앱에서 적립금이 들어왔는지 확인하세요. 지급일부터 1년 안에 써야 해요.",
+      "howTo": "컬리 앱 적립금 내역 확인. 문의는 전담 고객센터 1644-1107",
+      "deadline": null,
+      "deadlineLabel": null,
+      "status": "use_by",
+      "officialUrl": "",
+      "officialUrlVerified": false,
+      "sources": [
+        {
+          "url": "https://www.kpinews.kr/newsView/1065597969067878",
+          "outlet": "KPI뉴스",
+          "title": "컬리, 개인정보 유출에 최대 15만원 적립금…2차 피해 불안 여전"
+        },
+        {
+          "url": "https://www.fnnews.com/news/202611202135010179",
+          "outlet": "파이낸셜뉴스",
+          "title": "컬리서 1만여명 개인정보 유출…최대 15만원 적립금 보상키로"
+        },
+        {
+          "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=199518",
+          "outlet": "알파경제",
+          "title": "[심층] 정산금 주려 받은 주민번호…컬리, 유출 보상은 앱 적립금 최대 15만원"
+        }
+      ],
+      "lastChecked": "2026-12-02",
+      "services": [
+        "컬리"
+      ],
+      "notes": "KPI뉴스(2026-11-23): 큐레이터 보상 '모두 완료' 회사 답변. 같은 날 오전 코리아리포트는 '지급 예정'. 지급 날짜 미공개라 deadline null. 사용기한 '지급일로부터 1년'(알파경제). 일반 회원 수는 보도마다 2명/4명으로 다르다. 임직원·일반 회원 보상 여부, 공식 큐레이터 페이지 URL은 확인하지 못했다."
+    },
+    {
+      "id": "coupang-2025",
+      "company": "쿠팡",
+      "title": "쿠팡 개인정보 유출 보상",
+      "incident": "2025년 11월 통지. 3,370만 계정 유출.",
+      "target": "유출 통지를 받은 쿠팡 회원(탈퇴 회원 포함)",
+      "reward": "5만 원 상당 구매이용권 4종(쿠팡 5,000원, 쿠팡이츠 5,000원, 쿠팡트래블 2만 원, 알럭스 2만 원)",
+      "action": "지금 챙길 수 있는 것이 없어요. 이용권은 2026년 4월 15일에 만료됐어요.",
+      "howTo": null,
+      "deadline": "2026-04-15",
+      "deadlineLabel": "이용권 사용 마감(종료)",
+      "status": "closed",
+      "officialUrl": "https://news.coupang.com/archives/58960/",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://biz.sbs.co.kr/amp/article/20000285264",
+          "outlet": "SBS Biz",
+          "title": "소비자 두 번 울린 쿠팡…보상쿠폰 알고보니 석달짜리"
+        },
+        {
+          "url": "https://www.khan.co.kr/article/202609162032015/",
+          "outlet": "경향신문",
+          "title": "쿠팡, 정보유출 ‘1인당 10만원 배상’ 거부"
+        }
+      ],
+      "lastChecked": "2026-11-30",
+      "services": [
+        "쿠팡",
+        "쇼핑"
+      ],
+      "notes": "한국소비자원 소비자분쟁조정위가 2026년 7월 신청인 50명에게 1인당 10만 원 배상을 결정했으나 쿠팡이 9월 11일 수용을 거부해 조정이 성립하지 않았다. 개인정보 분쟁조정위에 접수된 집단분쟁조정(약 14만 6천 명)의 결과는 확인하지 못했다."
+    },
+    {
+      "id": "skt-2025",
+      "company": "SK텔레콤",
+      "title": "SK텔레콤 유심 정보 유출 보상",
+      "incident": "2025년 유심 정보 해킹.",
+      "target": "2025년 7월 15일 기준 SK텔레콤 가입자와 SK텔레콤망 알뜰폰 가입자",
+      "reward": "2025년 8월 요금 50% 할인, 8~12월 매달 데이터 50GB 추가, 4월 19일~7월 14일 해지 고객 위약금 면제",
+      "action": "지금 신청할 수 있는 것이 없어요. 회사 보상은 2025년에 끝났어요.",
+      "howTo": null,
+      "deadline": "2025-12-31",
+      "deadlineLabel": "데이터 추가 제공 종료(종료)",
+      "status": "closed",
+      "officialUrl": "https://news.sktelecom.com/213571",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://news.sktelecom.com/213571",
+          "outlet": "SK텔레콤 뉴스룸",
+          "title": "SKT, 고객 신뢰 회복 위한 ‘책임과 약속’ 프로그램 발표"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20260130_0003497306",
+          "outlet": "뉴시스",
+          "title": "SKT, 해킹 피해 '1인 10만원' 조정안 불수용"
+        }
+      ],
+      "lastChecked": "2026-12-02",
+      "services": [
+        "SK텔레콤",
+        "통신"
+      ],
+      "notes": "SKT 뉴스룸(2025-07-04) '책임과 약속': 8월 요금 50% 할인 자동 적용(알뜰폰은 사업자 협의 조건), 데이터 50GB 8월~연말 매달 자동 제공, 위약금 면제(단말 할부금 제외). 그 밖에 T멤버십 제휴 할인, 멤버십 복원, 보안앱 1년 무료, 피해보상 보장제. 소비자원 조정안(1인당 10만 원 상당)과 개인정보 분쟁조정위 조정안(1인당 30만 원)을 회사가 받아들이지 않았다고 보도됐다(30만 원 조정안은 2026-12-02에 재확인하지 않음). 뉴시스(2026-01-30): 소비자분쟁조정위 신청인 58명 대상 의결에 SKT 불수용."
+    },
+    {
+      "id": "ddareungi-2026",
+      "company": "따릉이",
+      "title": "따릉이 회원정보 유출 보상",
+      "incident": "2024년 6월 따릉이 서버 해킹. 약 462만 건 유출. 2026년 7월 개별 안내.",
+      "target": "유출 안내를 받은 따릉이 회원",
+      "reward": "따릉이 이용권 1개(1시간 30일권 또는 2시간 15일권 중 선택, 5,000원 상당)",
+      "action": "쿠폰 선택은 2026년 11월 27일에 끝났어요. 이미 고른 분은 따릉이 앱 '내정보 > 보유쿠폰'에서 확인하세요.",
+      "howTo": null,
+      "deadline": "2026-11-27",
+      "deadlineLabel": "보상 쿠폰 선택 마감(종료)",
+      "status": "closed",
+      "officialUrl": "https://www.bikeseoul.com/customer/notice/noticeView.do?noticeSeq=6142&currentPageNo=1",
+      "officialUrlVerified": true,
+      "sources": [
+        {
+          "url": "https://www.bikeseoul.com/customer/notice/noticeView.do?noticeSeq=6362&currentPageNo=1",
+          "outlet": "따릉이 공지(서울시설공단)",
+          "title": "[재안내] 따릉이 회원정보 유출 관련 보상 이용권 선택기한 안내"
+        },
+        {
+          "url": "https://biz.heraldcorp.com/article/10814289",
+          "outlet": "헤럴드경제",
+          "title": "462만명 개인정보 유출 ‘따릉이’…30일 정기권으로 보상"
+        }
+      ],
+      "lastChecked": "2026-12-02",
+      "services": [
+        "따릉이",
+        "교통"
+      ],
+      "notes": "운영: 서울시설공단. 공단 공지(2026-08-14, 2026-10-27): 선택 기간 2026-08-26~11-27 23:59, 지나면 선택·사용 불가. 이미 선택한 일부 회원은 정기권 종료 다음 날 또는 보유 이용권 기간 뒤 92일까지 사용 가능해 아직 기한이 남았을 수 있다. 문의 1599-0120. 유출 항목: 아이디, 전화번호, 이메일, 주소, 생년월일, 성별, 체중(이름·주민번호 없음)."
+    }
+  ]
+}
