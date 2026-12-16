@@ -22,6 +22,203 @@
   },
   "items": [
     {
+      "howTo": "OK저축은행 개별 안내에서 확인. 이용권을 받고 등록하는 자세한 방법은 기사에 나오지 않았어요",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "이용권 등록 마감. 등록한 날부터 1년 동안 사용",
+      "paymentDate": null,
+      "status": "open",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "id": "oksavingsbank-2026",
+      "company": "OK저축은행",
+      "title": "OK저축은행 개인정보 유출 보상",
+      "incident": "2026년 10월 해킹 두 번으로 고객 정보 유출. 대출 신청 페이지에서 250명(이름, 생년월일, 휴대전화번호, 계좌번호, 주소, 연소득, 대출금액 등), 모바일 예금 서비스 페이지에서 268명(이름, 계좌번호, 상품명, 잔액 등).",
+      "target": "OK저축은행에서 개인정보가 유출된 고객 전원",
+      "reward": "금융명의보호 서비스 1년 이용권(NICE평가정보 '지키미케어십'. 본인 포함 가족 최대 5명의 불법 신용조회·명의도용 차단, 피싱·해킹 등 금융사기 피해는 보험 약관에 따라 최대 1,000만 원 보장)",
+      "action": "이용권은 2027년 12월 31일까지 등록해야 해요. 등록한 날부터 1년 동안 쓸 수 있어요.",
+      "officialUrl": "https://www.oksavingsbank.com",
+      "sources": [
+        {
+          "url": "https://www.newspim.com/news/view/20261216000968",
+          "outlet": "뉴스핌",
+          "title": "OK저축은행, 개인정보 유출 고객에 명의보호 서비스…최대 1000만원 보상"
+        },
+        {
+          "url": "https://www.etoday.co.kr/news/view/2661589",
+          "outlet": "이투데이",
+          "title": "OK저축은행, 정보 유출 후속 대책 마련⋯고객 전원에 명의보호 서비스"
+        },
+        {
+          "url": "https://www.hankyung.com/article/202610153388i",
+          "outlet": "한국경제",
+          "title": "OK저축은행 고객 250명 개인정보 유출…대출신청페이지 해킹"
+        },
+        {
+          "url": "https://www.khan.co.kr/article/202610161806001",
+          "outlet": "경향신문",
+          "title": "OK저축은행 대출 이어 예금고객도 해킹…268명 정보 추가 유출"
+        }
+      ],
+      "services": [
+        "OK저축은행",
+        "은행"
+      ],
+      "notes": "2026-12-16 보상안 발표(뉴스핌·이투데이). 유출 인원 250명+268명. 1차 공격은 10-11 밤~10-12 새벽(한국경제), 2차 날짜는 기사마다 10-15·10-16으로 달라 쓰지 않음. 공식 사이트는 첫 화면 접속만 확인했고 공지 본문은 못 읽음."
+    },
+    {
+      "howTo": "전용 상담센터 02-6021-9300(매일 09:00~21:00)이나 이메일 privacy@nicevan.co.kr로 보험 가입 신청 문의",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "open",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "id": "nicevan-2026",
+      "company": "나이스정보통신",
+      "title": "나이스정보통신 개인정보 유출 보상보험 지원",
+      "incident": "2026년 12월 9일 밤 외부 침입으로 4만 5,980건 유출. 가맹점 부가서비스 '머니플러스'에서 가맹점 임직원 4만 5,460건(이름, 휴대전화번호, 전화번호, 이메일), 단말기 출고관리 시스템에서 본사·대리점 임직원 520건(아이디, 비밀번호 포함). 카드번호, 계좌번호, 주민등록번호는 유출되지 않았다고 해요.",
+      "target": "나이스정보통신의 유출 통지를 받은 가맹점·대리점 임직원 등",
+      "reward": "피싱·해킹 금융사기 보상보험 1년(보험료는 회사 부담, 가입을 희망하는 분만)",
+      "action": "보험은 원하는 분이 직접 신청해야 해요. 통지를 못 받았어도 나이스정보통신과 거래하는 가맹점에서 일하거나 일했던 분은 상담센터에서 대상인지 확인할 수 있어요. 머니플러스를 쓰고 있다면 비밀번호도 바꾸세요.",
+      "officialUrl": "https://www.nicevan.co.kr/about/notice?content=NORMAL&id=501",
+      "sources": [
+        {
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282",
+          "outlet": "디지털투데이",
+          "title": "나이스정보통신, 가맹점·임직원 개인정보 4만5980건 유출"
+        },
+        {
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+          "outlet": "데일리시큐",
+          "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지"
+        }
+      ],
+      "services": [
+        "나이스정보통신",
+        "NICE정보통신",
+        "머니플러스",
+        "카드 결제"
+      ],
+      "notes": "2026-12-13 회사 공지 '개인정보 유출 안내 및 사과문' 본문을 직접 확인. 이름만 유출된 건 9,899건. 보험 신청 마감일과 보장 한도는 공지에 없음. 12-16 발표된 온통대전 카드정보 건은 유출 가능성 단계라 넣지 않음."
+    },
+    {
+      "howTo": "홈페이지 공지 없이 대상자에게 이메일로 따로 안내",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "id": "smilegate-2026",
+      "company": "스마일게이트",
+      "title": "스마일게이트 개인정보 유출",
+      "incident": "2026년 12월 13일 외부인이 내부 시스템에 접근해 6,953건 유출. 대부분 게임 플랫폼 '스토브' 입점사, 회원 계정, 고객센터 이용자의 이메일 주소와 회원번호예요. 결제 정보와 주민등록번호는 포함되지 않았다고 해요.",
+      "leakDate": "2026-12-13",
+      "scale": "6,953건",
+      "target": "스마일게이트의 유출 안내 이메일을 받은 스토브 회원·입점사·고객센터 이용자",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 2차 피해가 있으면 스마일게이트 고객센터나 이메일로 신고할 수 있어요.",
+      "officialUrl": "https://www.smilegate.com",
+      "sources": [
+        {
+          "url": "https://www.ddaily.co.kr/page/view/2026121616482812910",
+          "outlet": "디지털데일리",
+          "title": "스마일게이트, 개인정보 6953건 유출…'스토브' 입점사·회원정보 등(종합)"
+        },
+        {
+          "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248669",
+          "outlet": "세이프타임즈",
+          "title": "스마일게이트, 외부 위탁 아닌 '자체 운영 시스템' 뚫렸다"
+        }
+      ],
+      "services": [
+        "스마일게이트",
+        "스토브",
+        "게임"
+      ],
+      "notes": "2026-12-16 회사가 밝힘(디지털데일리). 세이프타임즈는 13일과 14일에 걸쳐 접근했고 고객센터 문의 내용도 유출 항목이라고 보도. 보상안 미발표."
+    },
+    {
+      "howTo": "CJ대한통운 홈페이지 공지 '개인정보 유출 관련 추가 안내'에서 확인. 전용번호 1855-0717",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "id": "cjlogistics-2026",
+      "company": "CJ대한통운",
+      "title": "CJ대한통운 오네 챗봇 개인정보 유출",
+      "incident": "2026년 11월 16일쯤 택배 서비스 오네(O-NE) 챗봇에서 비정상적인 자동 대량 접근을 발견했고, 12월 15일 유출 사실을 공지했어요. 택배 받는 사람 이름, 동 단위 주소, 일부 전화번호가 유출됐을 수 있어요. 주민등록번호 등 고유식별정보는 해당되지 않는다고 해요. 몇 명이 유출됐는지는 아직 확인 중이에요.",
+      "leakDate": null,
+      "scale": null,
+      "target": "CJ대한통운 택배를 받은 분 중 유출 대상으로 확인된 분(확인되면 회사가 차례로 개별 통지할 예정)",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 택배 배송을 사칭해 개인정보, 인증번호, 송금을 요구하는 연락을 조심하세요.",
+      "officialUrl": "https://www.cjlogistics.com/ko/newsroom/notice/NR_00001417",
+      "sources": [
+        {
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210268",
+          "outlet": "데일리시큐",
+          "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성"
+        },
+        {
+          "url": "https://www.newspost.kr/news/articleView.html?idxno=228516",
+          "outlet": "뉴스포스트",
+          "title": "CJ대한통운 챗봇 개인정보 유출…전화번호는 극소수 이용자만 해당"
+        }
+      ],
+      "services": [
+        "CJ대한통운",
+        "오네",
+        "택배"
+      ],
+      "notes": "2026-12-15 회사 추가 공지 본문을 직접 확인. 11-18 첫 공지 때는 유출 가능성 단계였고 전화번호는 빠져 있었음. 11-16은 발견한 날이고 실제 유출일은 공개되지 않아 leakDate는 비움. 규모 미공개. 보상안 미발표."
+    },
+    {
+      "howTo": "카디프생명 홈페이지 공지 '판매제휴 보험대리점 개인정보 유출 사실 안내 및 사과 말씀'에서 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-16",
+      "addedAt": "2026-12-16",
+      "id": "cardif-2026",
+      "company": "BNP파리바카디프생명",
+      "title": "BNP파리바카디프생명 개인정보 유출",
+      "incident": "2026년 12월 8일 보험 판매를 맡은 보험대리점 글로벌금융판매의 영업지원시스템에 외부인이 접근해 카디프생명 보험계약 고객 정보 일부 유출. 회사는 약 80건으로 추정하고, 유출 항목과 고객 수는 조사 중이에요.",
+      "leakDate": "2026-12-08",
+      "scale": "약 80건(추정)",
+      "target": "글로벌금융판매를 통해 카디프생명 보험에 가입한 고객 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 추가로 확인되는 내용은 해당 고객에게 따로 안내한다고 해요.",
+      "officialUrl": "https://www.cardif.co.kr",
+      "sources": [
+        {
+          "url": "https://view.asiae.co.kr/article/2026121415522307080",
+          "outlet": "아시아경제",
+          "title": "'한투 인수추진' 카디프생명…GA 협력사 고객 개인정보 약 80건 유출"
+        },
+        {
+          "url": "https://www.press9.kr/news/articleView.html?idxno=90091",
+          "outlet": "프레스나인",
+          "title": "카디프생명도 고객정보 유출…제휴 GA서 약 80건"
+        }
+      ],
+      "services": [
+        "BNP파리바카디프생명",
+        "카디프생명",
+        "글로벌금융판매",
+        "보험"
+      ],
+      "notes": "2026-12-14 회사 공지(아시아경제·프레스나인). 12-11 인지. 약 80건은 회사 추정치. 공식 사이트는 첫 화면만 열어 봤고 공지 본문은 못 읽음. 보상안 미발표."
+    },
+    {
       "howTo": "한미약품·한미사이언스·온라인팜 홈페이지 사과문에서 확인. 한미약품은 개인별 확인이 끝나면 따로 안내할 예정",
       "deadline": null,
       "deadlineLabel": null,
