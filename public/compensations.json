@@ -1,7 +1,7 @@
 {
   "_meta": {
     "app": "유출 보상 모아보기",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "statusValues": {
       "open": "지금 신청하거나 받을 수 있음",
       "use_by": "신청은 끝났고, 받은 보상의 사용기한이 남음",
@@ -21,6 +21,39 @@
     }
   },
   "items": [
+    {
+      "howTo": "겟스마트 개인정보 유출 전담 창구 02-1644-6634(09:30~18:00)나 이메일 edu@getsmart.co.kr에서 유출 여부와 항목 확인",
+      "deadline": null,
+      "deadlineLabel": null,
+      "paymentDate": null,
+      "status": "pending",
+      "officialUrlVerified": true,
+      "lastChecked": "2026-12-17",
+      "addedAt": "2026-12-17",
+      "id": "getsmart-2026",
+      "company": "겟스마트",
+      "title": "겟스마트 개인정보 유출",
+      "incident": "2026년 12월 13일 밤부터 14일 오전까지 외부 공격자가 기업 교육 플랫폼 관리자 사이트에 접근해 회원 정보 유출. 아이디, 이름, 휴대전화번호, 이메일, 생년월일, 회사·부서·직급, 수강 내역과 시험 점수 등이 포함되고, 일부 회원은 암호화된 비밀번호도 유출됐어요(회원마다 다름). 주민등록번호, 계좌번호, 카드번호, 주소는 유출되지 않았다고 해요. 몇 명이 유출됐는지는 공개하지 않았어요.",
+      "leakDate": "2026-12-13",
+      "scale": null,
+      "target": "겟스마트 교육 플랫폼(LMS)을 쓰는 회사의 교육 회원 중 유출 안내를 받은 분",
+      "reward": "아직 발표되지 않았어요",
+      "action": "보상 내용은 아직 나오지 않았어요. 교육 플랫폼 비밀번호를 바꾸고, 같은 비밀번호를 쓰는 다른 사이트도 함께 바꾸세요. 교육 이수나 시험 결과를 사칭한 문자·메일의 링크는 누르지 마세요.",
+      "officialUrl": "https://corp.getsmart.co.kr/landing/privacy-notice.html",
+      "sources": [
+        {
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
+          "outlet": "데일리시큐",
+          "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취"
+        }
+      ],
+      "services": [
+        "겟스마트",
+        "GetSmart",
+        "기업 교육"
+      ],
+      "notes": "2026-12-16 회사 공지 본문을 직접 확인(게시 기간 2027-01-15까지). 12-14 인지, 12-15 개인정보위·KISA 신고. 유출 인원 미공개. 보상안 미발표."
+    },
     {
       "howTo": "OK저축은행 개별 안내에서 확인. 이용권을 받고 등록하는 자세한 방법은 기사에 나오지 않았어요",
       "deadline": "2027-12-31",
